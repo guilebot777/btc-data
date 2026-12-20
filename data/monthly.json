@@ -1,6 +1,6 @@
 {
  "source": "Bitstamp BTC/USD daily OHLC (UTC). return_pct = month close / month open - 1",
- "updated_utc": "2026-12-19T04:57:42Z",
+ "updated_utc": "2026-12-20T04:47:36Z",
  "months": [
   {
    "month": "2012-01",
@@ -1258,8 +1258,8 @@
   {
    "month": "2026-12",
    "open": 59539.15,
-   "close": 46886.61,
-   "return_pct": -21.25,
+   "close": 46420.68,
+   "return_pct": -22.03,
    "partial": true
   }
  ]
